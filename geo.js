@@ -1,0 +1,30 @@
+/* Pays, provinces et territoires (source : GADM) */
+const PAYS = ["République démocratique du Congo"];
+const GEO = {
+  "Bas-Uele": ["Aketi","Aketi (ville)","Ango","Bambesa","Bondo","Bondo (ville)","Buta","Buta (ville)","Dingila","Poko"],
+  "Haut-Katanga": ["Kambove","Kasenga","Kipushi","Kipushi (ville)","Likasi","Lubumbashi","Mitwaba","Pweto","Sakania"],
+  "Haut-Lomami": ["Bukama","Kabongo","Kamina","Kamina (ville)","Kaniama","Malemba-Nkulu"],
+  "Haut-Uele": ["Aba","Dungu","Dungu (ville)","Faradje","Isiro","Niangara","Rungu","Wamba","Wamba (ville)","Watsa","Watsa (ville)"],
+  "Ituri": ["Ariwara","Aru","Aru (ville)","Bunia","Djugu","Ingbokolo","Irumu","Mahagi","Mahagi (ville)","Mambasa","Mongwalu"],
+  "Kasaï": ["Dekese","Ilebo","Ilebo (ville)","Kamonia","Luebo","Luebo (ville)","Mweka","Tshikapa"],
+  "Kasaï-Central": ["Demba","Dibaya","Dimbelenge","Kananga","Kazumba","Luiza","Tshimbulu"],
+  "Kasaï-Oriental": ["Kabeya-Kamwanga","Katanda","Lukalaba","Lupatapata","Mbuji-Mayi","Miabi","Miabi (ville)","Tshilenge","Tshilenge (ville)"],
+  "Kinshasa": ["Kinshasa"],
+  "Kongo-Central": ["Bangu","Boma","Inkisi","Kasangulu","Kasangulu (ville)","Kimvula","Lukula","Lukula (ville)","Luozi","Madimba","Matadi","Mbanza-Ngungu","Mbanza-Ngungu (ville)","Moanda","Moanda (ville)","Seke-Banza","Songololo","Tshela","Tshela (ville)"],
+  "Kwango": ["Feshi","Kahemba","Kahemba (ville)","Kasongo-Lunda","Kasongo-Lunda (ville)","Kenge","Kenge (ville)","Popokabaka"],
+  "Kwilu": ["Bagata","Bandundu","Bulungu","Bulungu (ville)","Dibaya-Lubwe","Gungu","Gungu (ville)","Idiofa","Idiofa (ville)","Kikwit","Mangai","Masi-Manimba","Masi-Manimba (ville)"],
+  "Lomami": ["Kabinda","Kabinda (ville)","Kamiji","Lubao","Lubao (ville)","Luilu","Mwene-Ditu","Ngandajika","Ngandajika (ville)"],
+  "Lualaba": ["Dilolo","Kapanga","Kasaji","Kolwezi","Lubudi","Mutshatsha","Sandoa"],
+  "Mai-Ndombe": ["Bolobo","Bolobo (ville)","Inongo","Inongo (ville)","Kiri","Kutu","Kwamouth","Mushie","Nioki","Oshwe","Yumbi"],
+  "Maniema": ["Kabambare","Kailo","Kalima","Kasongo","Kasongo (ville)","Kibombo","Kindu","Lubutu","Lubutu (ville)","Namoya","Pangi","Punia","Punia (ville)"],
+  "Mongala": ["Bongandanga","Bumba","Bumba (ville)","Lisala","Lisala (ville)"],
+  "Nord-Kivu": ["Beni","Butembo","Goma","Lubero","Masisi","Nyiragongo","Oicha","Oïcha (ville)","Rutshuru","Rutshuru (ville)","Walikale"],
+  "Nord-Ubangi": ["Bosobolo","Businga","Gbadolite","Mobayi-Mbongo","Mobayi-Mbongo (ville)","Yakoma"],
+  "Sankuru": ["Bena-Dibele","Katako-Kombe","Kole","Lodja","Lodja (ville)","Lomela","Lubefu","Lusambo","Lusambo (ville)","Tshumbe"],
+  "Sud-Kivu": ["Baraka","Bukavu","Fizi","Idjwi","Kabare","Kalehe","Kamituga","Mwenga","Shabunda","Shabunda (ville)","Uvira","Uvira (ville)","Walungu"],
+  "Sud-Ubangi": ["Budjala","Gemena","Gemena (ville)","Kungu","Libenge","Zongo"],
+  "Tanganyika": ["Kabalo","Kalemie","Kalemie (ville)","Kaoze","Kongolo","Kongolo (ville)","Manono","Manono (ville)","Moba","Nyunzu"],
+  "Tshopo": ["Bafwasende","Banalia","Basoko","Basoko (ville)","Isangi","Isangi (ville)","Kisangani","Opala","Ubundu","Yahuma","Yangambi"],
+  "Tshuapa": ["Befale","Boende","Boende (ville)","Bokungu","Djolu","Ikela","Monkoto"],
+  "Équateur": ["Basankusu","Basankusu (ville)","Bikoro","Bolomba","Bomongo","Ingende","Lukolela","Makanza","Mbandaka"]
+};

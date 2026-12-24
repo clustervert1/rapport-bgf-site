@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Rapport d'analyse BGF III</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%231B2F6B'/%3E%3Crect x='6' y='17' width='5' height='9' fill='%23fff'/%3E%3Crect x='13.5' y='11' width='5' height='15' fill='%23fff'/%3E%3Crect x='21' y='6' width='5' height='20' fill='%23F28C28'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="haut">
+  <div class="nom"><h1>Projet BGF III : rapport d'analyse</h1><span id="etat" role="status"></span></div>
+  <div id="mode" role="group" aria-label="Affichage"></div>
+  <label class="per">Période <select id="periode"></select></label>
+  <div id="fin"></div>
+  <div class="actions">
+    <button id="excel" class="fort">Exporter en Excel</button>
+    <span id="bi"></span>
+    <button id="sauver">Sauvegarder</button>
+    <button id="ouvrir">Ouvrir une sauvegarde</button>
+    <input type="file" id="fichier" accept=".json" hidden>
+  </div>
+  <button id="compte" hidden></button>
+</header>
+<nav id="onglets" aria-label="Feuilles"></nav>
+<main id="vue"></main>
+<section id="connexion" hidden></section>
+<datalist id="provinces"><option>Sud-Kivu</option><option>Maniema</option><option>Tshopo</option><option>Kinshasa</option></datalist>
+<datalist id="personnes"></datalist>
+<dialog id="boite"></dialog>
+<div id="message" role="status"></div>
+<script src="config.js"></script>
+<script src="demarrage.js"></script>
+</body>
+</html>
